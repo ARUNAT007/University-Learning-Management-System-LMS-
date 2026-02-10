@@ -1,0 +1,30 @@
+.sidebar {
+  width: 220px;
+  height: 100vh;
+  background: linear-gradient(to bottom, #1e3c72, #2a5298);
+  position: fixed;
+  padding-top: 20px;
+}
+
+.sidebar a {
+  display: block;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  margin: 5px 10px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.sidebar a.active {
+  background: rgba(255, 255, 255, 0.35);
+}
+
+main {
+  margin-left: 240px;
+  padding: 25px;
+}
